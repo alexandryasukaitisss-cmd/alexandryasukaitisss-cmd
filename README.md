@@ -12,11 +12,12 @@ Install any app directly via my [Homebrew Tap](https://github.com/alexandryasuka
 
 ```sh
 brew tap alexandryasukaitisss-cmd/tap
-brew install --cask purrcore cadence worklight ambientdisplay ha-pip-cam
+brew install --cask raptor-macos purrcore cadence worklight ambientdisplay ha-pip-cam
 ```
 
 | App | What it does |
 | --- | --- |
+| **[Raptor](https://github.com/alexandryasukaitisss-cmd/raptor-macos)** | Calm native companion for [Rex](https://www.superlogical.com/rex) terminal sessions, [Hermes Agent](https://github.com/NousResearch/hermes-agent), and local loopback LLMs (`⌘J` jumps straight to blocked Rex panels; strict local-only privacy mode; `~4.4 MB`). |
 | **[PurrCore](https://github.com/alexandryasukaitisss-cmd/purrcore)** | Lightweight macOS menu bar CPU, RAM & per-core monitor with a running cat that speeds up under load (`~0%` CPU, `0` idle wakeups). |
 | **[Cadence](https://github.com/alexandryasukaitisss-cmd/cadence-macos)** | Fast native Apple Music controller with instant lyrics, favorites, and zero idle wakeups. Playback stays in Music.app. |
 | **[WorkLight](https://github.com/alexandryasukaitisss-cmd/worklight-macos)** | Menu bar On-Air / Busy Light controller for any Home Assistant RGB lamp — with optional CoreAudio auto-busy when your mic is active. |
