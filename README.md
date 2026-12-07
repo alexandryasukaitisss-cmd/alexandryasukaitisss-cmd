@@ -1,5 +1,3 @@
-# Aliaksandr Yasiukaitsis
-
 I build small, local-first tools that run on your own machine: native macOS Swift apps, blind-evaluation and verification infrastructure for AI agents, and the boring parts of software that need to be reliable.
 
 Most of my projects start with the same question: **what can stay on the machine, work without an account, and give a result you can verify?**
