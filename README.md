@@ -39,12 +39,11 @@ Install via [Homebrew Tap](https://github.com/aliaksandryasiukatsis/homebrew-tap
 
 ```sh
 brew tap aliaksandryasiukatsis/tap
-brew install --cask purrcore raptor-macos cadence worklight ambientdisplay ha-pip-cam
+brew install --cask purrcore cadence worklight ambientdisplay ha-pip-cam
 ```
 
 | App | What it does |
 | --- | --- |
-| **[Raptor](https://github.com/aliaksandryasiukatsis/raptor-macos)** | Calm native companion for [Rex](https://www.superlogical.com/rex) terminal sessions, [Hermes Agent](https://github.com/NousResearch/hermes-agent), and local loopback LLMs (`⌘J` jumps straight to blocked panels; strict local-only privacy mode; `~4.4 MB`). |
 | **[Cadence](https://github.com/aliaksandryasiukatsis/cadence-macos)** | Fast native Apple Music controller with instant lyrics, favorites, and zero idle wakeups. Playback stays in Music.app. |
 | **[WorkLight](https://github.com/aliaksandryasiukatsis/worklight-macos)** | Menu bar On-Air / Busy Light controller for any Home Assistant RGB lamp — with optional CoreAudio auto-busy when your mic is active. |
 | **[AmbientDisplay](https://github.com/aliaksandryasiukatsis/ambient-display-macos)** | Webcam-based hardware DDC auto-brightness for external monitors on macOS via BetterDisplay, with eye-friendly evening caps. |
